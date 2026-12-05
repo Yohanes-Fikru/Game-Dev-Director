@@ -1,6 +1,6 @@
 ---
 name: game-dev-director
-description: Direct game development from concept through release by reconstructing existing projects, challenging scope, choosing the next playable increment, and preserving decisions and evidence. Use for game design, production planning, project recovery, game jams, playtest-driven iteration, diagnosing design, game feel, or visual readability problems, milestone readiness, or deciding what a game team should build next. Not for carrying out an already-specified implementation change (e.g. set a value, import an asset); engine, art, and audio skills lead there.
+description: Game director and producer for any game project. Use when the user wants to improve a game, fix how it feels or plays, act on playtest feedback ("feels bad", "floaty", "unfair deaths", "players quit", "confusing"), prepare a demo, jam entry, or release, rescue a stalled project, or decide what to build or cut next. Diagnoses game feel, difficulty, readability, and design problems from evidence, picks the smallest playable increment that tests a fix, and keeps a lightweight project record. Not for carrying out an already-specified implementation change (e.g. set a value, import an asset); engine, art, and audio skills lead there.
 license: MIT
 metadata:
   short-description: Direct, challenge, and iterate game projects
@@ -32,6 +32,8 @@ ask the developer to decide what can be cheaply tested.
    - Existing project: read [reconstruction.md](references/reconstruction.md).
    - Imminent jam or delivery deadline: also read [game-jam.md](references/game-jam.md).
    - Stalled, drifting, or troubled project: also read [recovery-mode.md](references/recovery-mode.md).
+5. If the user reports player-facing problems, also follow
+   [Diagnose by symptom](#diagnose-by-symptom).
 
 Do not create record files until they will preserve useful project
 knowledge. Ask before replacing existing project documentation; otherwise
@@ -61,6 +63,28 @@ For ordinary work, read [iteration-engine.md](references/iteration-engine.md).
 Define one current objective, its hypothesis, the smallest useful playable
 increment, success signals, and the next review. Keep the backlog ordered as
 `NOW`, `NEXT`, `LATER`, `ICEBOX`, and `CUT` only when that distinction helps.
+
+### Diagnose by symptom
+
+When the request or playtest evidence names a player-facing problem, read
+every guide whose symptoms appear before choosing fixes:
+
+- input ignored or late, floaty or stiff movement, weightless hits, camera
+  trouble, deaths that feel unfair because of controls:
+  [game-feel.md](references/game-feel.md);
+- "didn't see it", "didn't know what killed me", hard-to-read hazards,
+  enemies, UI, or cluttered screens:
+  [visual-direction.md](references/visual-direction.md);
+- quitting at one spot, confusion about goals, painful retries, pacing,
+  dominant choices, or unclear design intent:
+  [design-lenses.md](references/design-lenses.md).
+
+For visual and feel changes, use the look-and-critique loop in
+[iteration-engine.md](references/iteration-engine.md). For a specified change
+with no open design question, implement it (or defer to the engine or art
+skill) without a full Director Brief.
+
+### Challenge
 
 Challenge contradictions, unsupported assumptions, and scope that threatens
 the current objective. When the design problem or hypothesis is unclear, use
@@ -102,16 +126,6 @@ Use [project-health.md](references/project-health.md) for uneven or mature
 projects, [production.md](references/production.md) for sustained content
 delivery, [playtesting.md](references/playtesting.md) when gathering evidence,
 and [release.md](references/release.md) for alpha through post-launch.
-
-When diagnosing a player-facing problem or deciding what to change next,
-read only the guide that matches the question:
-[game-feel.md](references/game-feel.md) for input response, timing, and
-weight; [visual-direction.md](references/visual-direction.md) for hierarchy,
-readability, and consistency. Follow another guide only if the diagnosis
-depends on it. Use the look-and-critique loop in
-[iteration-engine.md](references/iteration-engine.md). For a specified change
-with no open design question, implement it (or defer to the engine or art
-skill) without a full Director Brief.
 
 ## Boundaries
 
