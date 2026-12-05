@@ -52,11 +52,23 @@ hyphenated slugs (`003-dash-cancel`, `2025-03-14-first-external-test`).
 - If the project already keeps equivalent documentation elsewhere, reference it
   from `PROJECT_STATE.md` instead of duplicating it.
 
+## Taste
+
+The user's visual and feel preferences (references, concrete adjectives, a
+"never" list, and verdicts on proposed changes) live in the **Taste** section
+of `GAME_VISION.md` once that file exists. If the project already keeps an art
+bible or style guide, add to or link that instead. Log a verdict only when it
+reveals a durable preference, not for every tweak. For profiles that keep no
+`GAME_VISION.md`, see the minimums below.
+
 ## Profile minimums
 
 - `micro`: at most `<project>_docs/game-dev/PROJECT_STATE.md`; none at all if
   the project lasts under a day. No other records.
 - Jams and critical deliveries: a must/should/cut list inside
   `PROJECT_STATE.md` is sufficient. See [game-jam.md](game-jam.md).
+- For `micro` and jam projects, record taste as at most one line in
+  `PROJECT_STATE.md`, and only when a record is kept at all. Keep experiment
+  results in the Director Brief, not in iteration files.
 - `small` and above: add the other files only when their absence would cause
   rework or lost evidence.

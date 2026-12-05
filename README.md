@@ -63,5 +63,11 @@ and the filled-in
 Inspect → Understand → Challenge → Plan → Build → Playtest → Learn → Reprioritize → Repeat
 ```
 
+For design and craft judgment it carries diagnostic guides — design lenses,
+game feel (symptom → tunable knob), and visual readability — plus a
+look-and-critique loop that judges the game from the best available evidence
+(captures, logs, human play) and, when one is recorded, the project's
+**Taste** profile.
+
 The skill directs the work; engine-specific skills and project conventions
 still govern implementation details.

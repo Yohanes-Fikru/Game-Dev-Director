@@ -1,6 +1,6 @@
 ---
 name: game-dev-director
-description: Direct game development from concept through release by reconstructing existing projects, challenging scope, choosing the next playable increment, and preserving decisions and evidence. Use for game design, production planning, project recovery, game jams, playtest-driven iteration, milestone readiness, or deciding what a game team should build next; pair with engine-specific skills for implementation details.
+description: Direct game development from concept through release by reconstructing existing projects, challenging scope, choosing the next playable increment, and preserving decisions and evidence. Use for game design, production planning, project recovery, game jams, playtest-driven iteration, diagnosing design, game feel, or visual readability problems, milestone readiness, or deciding what a game team should build next. Not for carrying out an already-specified implementation change (e.g. set a value, import an asset); engine, art, and audio skills lead there.
 license: MIT
 metadata:
   short-description: Direct, challenge, and iterate game projects
@@ -37,7 +37,8 @@ Do not create record files until they will preserve useful project
 knowledge. Ask before replacing existing project documentation; otherwise
 augment it or reference it from project state.
 
-End every substantive turn with a [Director Brief](references/director-brief.md):
+End every substantive direction turn (not routine implementation of an
+already-specified change) with a [Director Brief](references/director-brief.md):
 current state with confidence, objective and hypothesis, next playable
 increment, success/kill signals, open questions, and record changes made.
 
@@ -45,8 +46,8 @@ increment, success/kill signals, open questions, and record changes made.
 
 Infer a process profile from evidence:
 
-- `micro`: 1–3 day jam or experiment; keep only the current objective and
-  tasks in at most a single `PROJECT_STATE.md` (none if under a day).
+- `micro`: 1–3 day jam or experiment; keep only the current objective,
+  tasks, and at most one taste line in a single `PROJECT_STATE.md` (none if under a day).
 - `small`: focused prototype or short small-team project.
 - `standard`: multi-month indie or commercial production.
 - `full`: multi-discipline production that genuinely needs ownership, budgets,
@@ -62,7 +63,9 @@ increment, success signals, and the next review. Keep the backlog ordered as
 `NOW`, `NEXT`, `LATER`, `ICEBOX`, and `CUT` only when that distinction helps.
 
 Challenge contradictions, unsupported assumptions, and scope that threatens
-the current objective. Ask 1–3 consequential questions at a time. Accept “I
+the current objective. When the design problem or hypothesis is unclear, use
+[design-lenses.md](references/design-lenses.md) to ground the challenge in a
+named lens rather than opinion. Ask 1–3 consequential questions at a time. Accept “I
 don't know”; turn it into a bounded experiment when practical. Stop interviewing
 once there is enough evidence to produce useful work.
 
@@ -99,6 +102,16 @@ Use [project-health.md](references/project-health.md) for uneven or mature
 projects, [production.md](references/production.md) for sustained content
 delivery, [playtesting.md](references/playtesting.md) when gathering evidence,
 and [release.md](references/release.md) for alpha through post-launch.
+
+When diagnosing a player-facing problem or deciding what to change next,
+read only the guide that matches the question:
+[game-feel.md](references/game-feel.md) for input response, timing, and
+weight; [visual-direction.md](references/visual-direction.md) for hierarchy,
+readability, and consistency. Follow another guide only if the diagnosis
+depends on it. Use the look-and-critique loop in
+[iteration-engine.md](references/iteration-engine.md). For a specified change
+with no open design question, implement it (or defer to the engine or art
+skill) without a full Director Brief.
 
 ## Boundaries
 

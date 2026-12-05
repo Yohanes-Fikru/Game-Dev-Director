@@ -26,7 +26,40 @@ interpretation, and decide:
 - `CHANGE`: the belief remains plausible but implementation or framing failed;
 - `CUT`: the value is not supported or the cost threatens the game.
 
-Record the evidence and rationale in the iteration file
+## Look-and-critique loop
+
+When diagnosing a visual or game feel problem, judge from the best evidence
+available rather than from code alone:
+
+- stills for composition, hierarchy, and readability;
+- matched clips (same scenario, same input) for motion and effects;
+- logs, debug overlays, or tests for input handling and timing;
+- human play for perceived feel, which captures cannot show.
+
+1. Gather the before evidence: a capture you can take, one the user supplied,
+   or the build you can run. If you cannot capture or run the game, say which
+   evidence is missing and continue with the checks you can do.
+2. Critique it against [visual-direction.md](visual-direction.md) or
+   [game-feel.md](game-feel.md) and any recorded Taste (see
+   [project-record.md](project-record.md#taste)).
+3. If the request is critique only, or you are not able or not asked to
+   change the game, stop at a recommendation. Otherwise change one thing,
+   ideally a tunable parameter.
+4. Gather matching after evidence and compare it with the before. If you
+   cannot, say what the user should capture or check to confirm the change.
+5. For feel changes, ask the relevant human feel questions
+   ([game-feel.md](game-feel.md#human-feel-check)). If no human is available,
+   mark subjective validation as pending rather than blocking.
+
+Record results only as the project's profile allows
+([project-record.md](project-record.md#profile-minimums)); otherwise keep
+them in the Director Brief.
+
+## Record
+
+Within the project's profile minimums
+([project-record.md](project-record.md#profile-minimums)), record the
+evidence and rationale in the iteration file
 (`<project>_docs/game-dev/iterations/NNN-short-slug.md`, see
 [project-record.md](project-record.md)), update the backlog in
 `<project>_docs/game-dev/PROJECT_STATE.md`, and choose the next objective.

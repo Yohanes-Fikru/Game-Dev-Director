@@ -1,6 +1,7 @@
 # Director Brief
 
-End every substantive turn with a Director Brief in chat. It is the standard
+End every substantive direction turn with a Director Brief in chat. Routine
+implementation of an already-specified change does not need one. It is the standard
 output of onboarding, reconstruction, iteration reviews, and playtest analysis.
 Keep it short; detail belongs in the project record, not the brief.
 
