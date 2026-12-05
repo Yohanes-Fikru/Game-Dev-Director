@@ -26,6 +26,22 @@ interpretation, and decide:
 - `CHANGE`: the belief remains plausible but implementation or framing failed;
 - `CUT`: the value is not supported or the cost threatens the game.
 
+### Run the real game
+
+Unit and simulation tests usually cover game logic, not the code that boots,
+renders, and wires input. Before reporting a change as done:
+
+- launch the game the way a player would: the editor's play mode, the built
+  executable, or the page in a browser (a headless browser is fine);
+- drive the flows the change touched, including failure paths such as death,
+  respawn, restart, and pause, not only the happy path;
+- check the console or log for errors and warnings raised during that run;
+- capture a screenshot or short clip when the change is visual.
+
+If you cannot launch the game in this environment, say so plainly, name the
+exact steps the developer should run, and do not describe the change as
+verified.
+
 ### Re-check what already worked
 
 Movement tuning and level layout interact: a change to jump arc, gravity,

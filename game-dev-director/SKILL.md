@@ -148,3 +148,6 @@ and [release.md](references/release.md) for alpha through post-launch.
   hazards, or checkpoints, re-check that routes, jumps, and progress markers
   that worked before still work (see
   [iteration-engine.md](references/iteration-engine.md#build-and-review)).
+- Passing tests are not a running game. Before calling a change done, launch
+  the real game through its actual entry point and exercise the changed flow
+  ([iteration-engine.md](references/iteration-engine.md#run-the-real-game)).
