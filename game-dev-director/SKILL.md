@@ -18,6 +18,12 @@ Use this loop:
 Prefer a playable, testable increment over isolated feature completion. Do not
 ask the developer to decide what can be cheaply tested.
 
+Load references progressively. Do not read the `references/` folder in bulk:
+after this file, read only the references your route and the reported
+symptoms name below (usually two to four), and open another only when a step
+you are taking needs it. This file already summarizes the Director Brief and
+record layout; open those references only when writing a brief or a record.
+
 ## Start or Resume
 
 1. Read repository instructions and `<project>_docs/game-dev/PROJECT_STATE.md`
@@ -27,11 +33,14 @@ ask the developer to decide what can be cheaply tested.
    build evidence before asking the user to describe what is already visible.
 3. If project state exists, verify it against current evidence and resume the
    active objective. Do not repeat onboarding.
-4. Otherwise, choose the route:
+4. Otherwise, choose one route (add a second only if it clearly applies):
    - New or mostly conceptual project: read [onboarding.md](references/onboarding.md).
    - Existing project: read [reconstruction.md](references/reconstruction.md).
-   - Imminent jam or delivery deadline: also read [game-jam.md](references/game-jam.md).
-   - Stalled, drifting, or troubled project: also read [recovery-mode.md](references/recovery-mode.md).
+   - Jam, or a delivery deadline within days that forces a feature freeze:
+     also read [game-jam.md](references/game-jam.md).
+   - Stalled, repeatedly rewritten, or without a credible playable target:
+     also read [recovery-mode.md](references/recovery-mode.md). Ordinary
+     playtest complaints are not recovery.
 5. If the user reports player-facing problems, also follow
    [Diagnose by symptom](#diagnose-by-symptom).
 
@@ -135,3 +144,7 @@ and [release.md](references/release.md) for alpha through post-launch.
   technical domains. This skill chooses why and what next.
 - Never disguise guesses as project facts or maturity percentages as quality.
 - In an emergency, protect runnable builds and user data before polish.
+- Protect what already works. After changing movement tuning, level layout,
+  hazards, or checkpoints, re-check that routes, jumps, and progress markers
+  that worked before still work (see
+  [iteration-engine.md](references/iteration-engine.md#build-and-review)).

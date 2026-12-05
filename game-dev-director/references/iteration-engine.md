@@ -26,6 +26,21 @@ interpretation, and decide:
 - `CHANGE`: the belief remains plausible but implementation or framing failed;
 - `CUT`: the value is not supported or the cost threatens the game.
 
+### Re-check what already worked
+
+Movement tuning and level layout interact: a change to jump arc, gravity,
+speed, gap width, hazard position, or checkpoint trigger can break a route
+that used to be safe. After such a change:
+
+- list the critical traversals (each gap, ledge, and hazard approach, from
+  the takeoff spots a player would plausibly use, both tapped and held);
+- confirm each still succeeds, ideally with an automated traversal or
+  simulation check that runs in the project's tests;
+- confirm checkpoints and other progress markers trigger however the player
+  passes them (running, jumping over, landing beyond);
+- if something that used to be safe now fails, fix it or report it as an
+  intended difficulty change.
+
 ## Look-and-critique loop
 
 When diagnosing a visual or game feel problem, judge from the best evidence

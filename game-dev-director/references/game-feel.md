@@ -63,6 +63,9 @@ debug overlays, animation timings, whether buffer and coyote windows fire,
 and matched before/after clips. Inspect the input code when inputs seem
 dropped; captures alone will not explain it.
 
+When adding buffered or held input, clear it on focus loss, pause, respawn,
+and restart, so a stale press or held key cannot act on the new state.
+
 ## Human feel check
 
 After a feel change, pick the one or two questions that test the hypothesis,
