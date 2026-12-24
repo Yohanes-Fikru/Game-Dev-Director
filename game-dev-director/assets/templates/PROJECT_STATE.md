@@ -8,6 +8,7 @@ Last verified: YYYY-MM-DD
 - Target player and platform:
 - Process profile: micro | small | standard | full
 - Overall stage:
+- Current target and date:
 - Hard constraints:
 
 ## Current Iteration

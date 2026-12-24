@@ -9,7 +9,9 @@ knowledge worth resuming from.
 The folder is plain Markdown in a visible, distinctly named directory so the
 user can open or add it to an Obsidian vault and pick it out of a list of
 folders. Never place it under an engine-managed asset folder such as Unity's
-`Assets/` or Godot's `res://` import roots.
+`Assets/`. In Godot, `res://` is the folder containing `project.godot`; when
+that is the repository root, keep the record at the root and add an empty
+`.gdignore` file inside `<project>_docs/game-dev/` so Godot skips it.
 
 ## Resolving the docs folder
 
@@ -63,10 +65,15 @@ reveals a durable preference, not for every tweak. For profiles that keep no
 
 ## Profile minimums
 
+Infer the profile from the project: `micro` is a 1–3 day jam or experiment,
+`small` a focused prototype or short project, `standard` a multi-month
+production, and `full` a multi-discipline production with real coordination
+needs.
+
 - `micro`: at most `<project>_docs/game-dev/PROJECT_STATE.md`; none at all if
   the project lasts under a day. No other records.
 - Jams and critical deliveries: a must/should/cut list inside
-  `PROJECT_STATE.md` is sufficient. See [game-jam.md](game-jam.md).
+  `PROJECT_STATE.md` is sufficient.
 - For `micro` and jam projects, record taste as at most one line in
   `PROJECT_STATE.md`, and only when a record is kept at all. Keep experiment
   results in the Director Brief, not in iteration files.

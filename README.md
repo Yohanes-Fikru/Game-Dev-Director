@@ -1,7 +1,10 @@
 # Game Dev Director
 
-`game-dev-director` is an Agent Skill that helps an agent inspect, plan, challenge,
-iterate on, and ship game projects—from a 48-hour jam to a commercial release.
+`game-dev-director` is an Agent Skill that makes an agent work on a game the way
+a senior developer, artist, and producer would—from a 48-hour jam to a
+commercial release. It researches how real games solved the problem at hand,
+judges the running build, and raises what the current iteration is missing for
+your target.
 
 The skill adapts to the project's scale and actual maturity. It can start with a
 new idea or reconstruct an existing project, then keeps continuity in a small
@@ -23,7 +26,7 @@ location:
 Or, with the [`skills`](https://github.com/vercel-labs/skills) CLI:
 
 ```sh
-npx skills add Yohanes-Fikru/AgenticGameDeveloper
+npx skills add Yohanes-Fikru/Game-Dev-Director
 ```
 
 Then ask your agent to use `game-dev-director` for a game project. On first use
@@ -60,14 +63,15 @@ and the filled-in
 ## Operating loop
 
 ```text
-Inspect → Understand → Challenge → Plan → Build → Playtest → Learn → Reprioritize → Repeat
+Look → Research → Decide → Build → Judge → Look for what's missing → Repeat
 ```
 
-For design and craft judgment it carries diagnostic guides — design lenses,
-game feel (symptom → tunable knob), and visual readability — plus a
-look-and-critique loop that judges the game from the best available evidence
-(captures, logs, human play) and, when one is recorded, the project's
-**Taste** profile.
+It does not teach the agent game design it already knows. It sets how the agent
+works: [researching real games](game-dev-director/references/research.md),
+judging the game from the best available evidence (captures, logs, human play),
+and running a [gap review](game-dev-director/references/gap-review.md) that
+suggests at most three missing things, ranked for what you are targeting now.
+Suggestions outside your request wait for your agreement.
 
 The skill directs the work; engine-specific skills and project conventions
 still govern implementation details.
