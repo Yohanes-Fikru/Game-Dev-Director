@@ -20,6 +20,13 @@ In one sentence, what experience is worth protecting?
 
 Player action → feedback → consequence → reason to continue
 
+## Taste
+
+- References (what specifically is liked in each):
+- Adjectives made concrete (e.g. "punchy = short hitstop + heavy impact sound"):
+- Never:
+- Verdicts (date — change — approved/rejected — why):
+
 ## Scope Boundary
 
 - Must contain:

@@ -3,6 +3,7 @@
 - Number:
 - Objective:
 - Hypothesis:
+- References (game, what we take, link):
 - Playable increment:
 - Success signals:
 - Kill or change signals:

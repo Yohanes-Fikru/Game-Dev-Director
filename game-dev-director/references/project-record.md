@@ -9,7 +9,9 @@ knowledge worth resuming from.
 The folder is plain Markdown in a visible, distinctly named directory so the
 user can open or add it to an Obsidian vault and pick it out of a list of
 folders. Never place it under an engine-managed asset folder such as Unity's
-`Assets/` or Godot's `res://` import roots.
+`Assets/`. In Godot, `res://` is the folder containing `project.godot`; when
+that is the repository root, keep the record at the root and add an empty
+`.gdignore` file inside `<project>_docs/game-dev/` so Godot skips it.
 
 ## Resolving the docs folder
 
@@ -52,11 +54,28 @@ hyphenated slugs (`003-dash-cancel`, `2025-03-14-first-external-test`).
 - If the project already keeps equivalent documentation elsewhere, reference it
   from `PROJECT_STATE.md` instead of duplicating it.
 
+## Taste
+
+The user's visual and feel preferences (references, concrete adjectives, a
+"never" list, and verdicts on proposed changes) live in the **Taste** section
+of `GAME_VISION.md` once that file exists. If the project already keeps an art
+bible or style guide, add to or link that instead. Log a verdict only when it
+reveals a durable preference, not for every tweak. For profiles that keep no
+`GAME_VISION.md`, see the minimums below.
+
 ## Profile minimums
+
+Infer the profile from the project: `micro` is a 1–3 day jam or experiment,
+`small` a focused prototype or short project, `standard` a multi-month
+production, and `full` a multi-discipline production with real coordination
+needs.
 
 - `micro`: at most `<project>_docs/game-dev/PROJECT_STATE.md`; none at all if
   the project lasts under a day. No other records.
 - Jams and critical deliveries: a must/should/cut list inside
-  `PROJECT_STATE.md` is sufficient. See [game-jam.md](game-jam.md).
+  `PROJECT_STATE.md` is sufficient.
+- For `micro` and jam projects, record taste as at most one line in
+  `PROJECT_STATE.md`, and only when a record is kept at all. Keep experiment
+  results in the Director Brief, not in iteration files.
 - `small` and above: add the other files only when their absence would cause
   rework or lost evidence.

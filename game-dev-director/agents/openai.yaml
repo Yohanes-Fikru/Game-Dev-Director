@@ -1,4 +1,4 @@
 interface:
   display_name: "Game Dev Director"
-  short_description: "Direct, challenge, and iterate game projects"
-  default_prompt: "Use $game-dev-director to inspect this game project and choose the next playable objective."
+  short_description: "Think like a senior game developer, artist, and producer"
+  default_prompt: "Use $game-dev-director to inspect this game, research how real games solve its current problem, and tell me what is missing for my target."
